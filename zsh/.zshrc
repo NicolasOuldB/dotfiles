@@ -124,5 +124,4 @@ fi
 # Load local overrides (not tracked by stow/dotfiles)
 [[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
 
-
 . "$HOME/.local/bin/env"
