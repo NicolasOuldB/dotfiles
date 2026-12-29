@@ -74,7 +74,7 @@ local settings: OmniWMSettings = {
             minWidth = 90,
         },
         {
-            assignToWorkspace = "2",
+            assignToWorkspace = "5",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.microsoft.Outlook",
             id = "8ECAB78B-BCDD-4245-BC25-1609A49B1C86",
@@ -103,7 +103,7 @@ local settings: OmniWMSettings = {
             layout = "float",
         },
         {
-            assignToWorkspace = "4",
+            assignToWorkspace = "3",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.superlogical.rex",
             id = "F0D5A092-859C-4F61-8A58-C021F93BC55E",
@@ -122,10 +122,22 @@ local settings: OmniWMSettings = {
             id = "2B1B5CA3-813E-44AB-8B37-B58585D46A19",
         },
         {
-            assignToWorkspace = "2",
+            assignToWorkspace = "5",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.microsoft.teams2",
             id = "D06C6CAC-B0D2-4F4B-A1A6-38E88674A28A",
+        },
+        {
+            assignToWorkspace = "2",
+            assignToWorkspaceForAllWindows = true,
+            bundleId = "com.github.githubapp",
+            id = "60FE039B-BCF1-47D6-A984-902CC61FB5C4",
+        },
+        {
+            assignToWorkspace = "4",
+            assignToWorkspaceForAllWindows = true,
+            bundleId = "md.obsidian",
+            id = "CFB7FDDB-3AEC-4E1D-8BCD-6789DA55B588",
         },
     },
     appTheming = {
