@@ -93,6 +93,16 @@ local settings: OmniWMSettings = {
             layout = "float",
         },
         {
+            bundleId = "com.apple.systempreferences",
+            id = "9F7CB252-7E01-489E-8A01-AE73A57F3100",
+            layout = "float",
+        },
+        {
+            bundleId = "com.cisco.secureclient.gui",
+            id = "635860CF-9D42-40AA-A9DE-87A0CBBFBCE7",
+            layout = "float",
+        },
+        {
             assignToWorkspace = "4",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.superlogical.rex",
