@@ -26,8 +26,8 @@ vim.keymap.set("n", "n", "nzzzv", { desc = "Centers cursor for next search" })
 vim.keymap.set("n", "N", "Nzzzv", { desc = "Centers cursor for previous search" })
 vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv", { desc = "Moves selected text one down" })
 vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv", { desc = "Moves selected text one up" })
-vim.keymap.set('v', '<', '<gv', { desc = "Stays in visual mod after shifting"})
-vim.keymap.set('v', '>', '>gv')
+vim.keymap.set('v', '<', '<gv', { desc = "Stays in visual mod after shifting "})
+vim.keymap.set('v', '>', '>gv', { desc = "Stays in visual mod after shifting "})
 
 vim.opt.clipboard = 'unnamedplus'
 vim.opt.hlsearch = true
@@ -40,6 +40,8 @@ vim.pack.add{
     { src = 'https://github.com/mason-org/mason.nvim' },
     { src = 'https://github.com/mason-org/mason-lspconfig.nvim' },
     { src = 'https://github.com/WhoIsSethDaniel/mason-tool-installer.nvim' },
+    { src = 'https://github.com/ThePrimeagen/vim-be-good'},
+    { src = 'https://github.com/Weyaaron/nvim-training'}
 }
 
 require('mason').setup()

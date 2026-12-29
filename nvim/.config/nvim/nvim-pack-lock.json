@@ -15,6 +15,14 @@
     "nvim-lspconfig": {
       "rev": "6419b36f50c42420cbbf1d3ffba573094cf414c8",
       "src": "https://github.com/neovim/nvim-lspconfig"
+    },
+    "nvim-training": {
+      "rev": "ab38d312d277fc8e1a123dd7c3b41e710f56e331",
+      "src": "https://github.com/Weyaaron/nvim-training"
+    },
+    "vim-be-good": {
+      "rev": "0ae3de14eb8efc6effe7704b5e46495e91931cc5",
+      "src": "https://github.com/ThePrimeagen/vim-be-good"
     }
   }
 }
