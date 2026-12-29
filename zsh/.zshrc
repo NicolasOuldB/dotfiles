@@ -114,3 +114,14 @@ fi
 [[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
 
 . "$HOME/.local/bin/env"
+
+# Rex CLI: inside Rex keep the server's own rex first; elsewhere use the app bundle's copy
+if [[ -n "$REX_BIN_DIR" ]]; then
+  path=("$REX_BIN_DIR" $path)
+else
+  for _rex_dir in "/Applications/Rex Beta.app" "/Applications/Rex.app"; do
+    _rex_dir="$_rex_dir/Contents/Helpers/Rex Server.rex/Contents/MacOS"
+    [[ -x "$_rex_dir/rex" ]] && { path+=("$_rex_dir"); break; }
+  done
+  unset _rex_dir
+fi
