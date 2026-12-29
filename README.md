@@ -29,6 +29,13 @@ Raccourcis (Option = alt) :
 - Raccourcis OmniWM modifiés : fenêtre précédente `ctrl+alt+tab` (au lieu de `alt+tab`), changer de disposition `alt+/` (au lieu de `alt+shift+l`), onglets `alt+,` (au lieu de `alt+t`). Sans raccourci désormais : taille précédente (ex-`alt+,`), élargir la colonne (ex-`ctrl+alt+f`), hauteur de fenêtre (ex-`alt+shift+-/=`).
 - La config se recharge toute seule à l'enregistrement.
 
+## Archives
+`archives/` contient les anciennes configs (AeroSpace, SketchyBar, JankyBorders), plus utilisées. Pour en restaurer une :
+```bash
+cd ~/dotfiles
+stow -d archives -t ~ aerospace
+```
+
 ## Rex
 La config de Rex (`rex/.config/rex/init.lua`) remplace celles de Ghostty et tmux (gardées en secours).
 
