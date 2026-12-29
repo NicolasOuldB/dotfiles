@@ -6,32 +6,25 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
 fi
 
 # ---------------------
-# Detect OS
-# ---------------------
-OS="$(uname -s)"
-
-# ---------------------
 # Path and Environment
 # ---------------------
 export NVM_DIR="$HOME/.nvm"
-if [[ -s "/opt/homebrew/opt/nvm/nvm.sh" ]]; then
-  source "/opt/homebrew/opt/nvm/nvm.sh"
-elif [[ -s "$NVM_DIR/nvm.sh" ]]; then
-  source "$NVM_DIR/nvm.sh"
-fi
+# Resolving the default version via nvm is slow, so put the newest installed
+# match for the default alias (e.g. "22") on PATH directly and load nvm with --no-use.
+() {
+  local default
+  [[ -r "$NVM_DIR/alias/default" ]] && default="$(<"$NVM_DIR/alias/default")"
+  local -a matches=("$NVM_DIR"/versions/node/v${default#v}(|.*)(N/nOn))
+  if [[ -n "$default" && -n "$matches" ]]; then
+    path=("$matches[1]/bin" $path)
+    [[ -s "$NVM_DIR/nvm.sh" ]] && source "$NVM_DIR/nvm.sh" --no-use
+  else
+    [[ -s "$NVM_DIR/nvm.sh" ]] && source "$NVM_DIR/nvm.sh"
+  fi
+}
 
 export VISUAL=nvim
 export EDITOR=nvim
-
-# NVM setup (adjust path based on platform)
-export NVM_DIR="$HOME/.nvm"
-if [[ "$OS" == "Darwin" ]]; then
-  # macOS: use Homebrew path if available
-  [[ -s "/opt/homebrew/opt/nvm/nvm.sh" ]] && source "/opt/homebrew/opt/nvm/nvm.sh"
-else
-  # Linux default
-  [[ -s "/usr/share/nvm/init-nvm.sh" ]] && source "/usr/share/nvm/init-nvm.sh"
-fi
 
 # ---------------------
 # Keybings
@@ -108,17 +101,13 @@ else
 fi
 
 autoload -Uz compinit && compinit # should stay after zinits and zstyles
+[[ -s "$NVM_DIR/bash_completion" ]] && source "$NVM_DIR/bash_completion"
 
 # Aliases
-if [[ "$OS" == "Darwin" ]]; then
-  # macOS: use `gls` if coreutils is installed
-  if command -v gls &> /dev/null; then
-    alias ls='gls --color=auto -F'
-  else
-    alias ls='ls -G -F'
-  fi
+if command -v gls &>/dev/null; then
+  alias ls='gls --color=auto -F'
 else
-  alias ls='ls --color=auto -F'
+  alias ls='ls -G -F'
 fi
 
 # Load local overrides (not tracked by stow/dotfiles)
