@@ -1,2 +1,5 @@
 **automatic_backups*
 nvim.log
+omniwm/.config/omniwm/.backups/
+omniwm/.config/omniwm/.install-*
+omniwm/.config/omniwm/omniwm-config.d.luau

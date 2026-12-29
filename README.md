@@ -8,8 +8,26 @@ brew bundle install
 ## Stow les fichiers du point
 ```bash
 cd ~/dotfiles
-stow zsh nvim tmux aerospace sketchybar jankyborders ghostty karabiner posting rex
+stow zsh nvim tmux omniwm ghostty karabiner posting rex
 ```
+
+## OmniWM
+Gestionnaire de fenêtres (disposition Niri, colonnes défilantes). Config dans `omniwm/.config/omniwm/` :
+- `settings.luau` : réglages (écart de 10, bordure orange de 8, barre de workspaces intégrée, workspaces 1–3 sur l'écran principal et 4–6 sur le secondaire, règles d'apps). La fenêtre Settings d'OmniWM réécrit ce fichier à travers le lien stow : relire le diff avant de committer.
+- `init.luau` : raccourcis repris d'AeroSpace.
+
+Premier lancement :
+- Autoriser OmniWM dans Réglages Système > Confidentialité et sécurité > **Accessibilité** et **Surveillance de l'entrée** (nécessaire pour le mode service).
+- Activer **Start at Login** dans OmniWM > Settings > General > Startup (non stocké dans les dotfiles, à refaire sur un nouveau Mac).
+- La barre et la bordure intégrées remplacent SketchyBar et JankyBorders.
+
+Raccourcis (Option = alt) :
+- `alt+h/j/k/l` : focus ; `alt+shift+h/l` : déplacer la colonne ; `alt+shift+j/k` : déplacer dans la colonne ; `alt+shift+flèches` : joindre/sortir de la colonne.
+- `alt+1..6` / `alt+shift+1..6` : aller au / envoyer vers le workspace (le focus suit) ; `alt+tab` : workspace précédent ; `alt+shift+tab` : envoyer le workspace sur l'écran suivant.
+- `alt+/` : Niri ↔ Dwindle ; `alt+,` : colonne en onglets ; `alt+shift+-/=` : redimensionner de 50 ; `alt+ctrl+f` : flottant ; `alt+ctrl+shift+f` : plein écran.
+- `alt+shift+;` : mode service (une touche) : `r` équilibrer, `f` flottant, `⌫` fermer les autres fenêtres du workspace, Échap pour sortir.
+- Raccourcis OmniWM modifiés : fenêtre précédente `ctrl+alt+tab` (au lieu de `alt+tab`), changer de disposition `alt+/` (au lieu de `alt+shift+l`), onglets `alt+,` (au lieu de `alt+t`). Sans raccourci désormais : taille précédente (ex-`alt+,`), élargir la colonne (ex-`ctrl+alt+f`), hauteur de fenêtre (ex-`alt+shift+-/=`).
+- La config se recharge toute seule à l'enregistrement.
 
 ## Rex
 La config de Rex (`rex/.config/rex/init.lua`) remplace celles de Ghostty et tmux (gardées en secours).
