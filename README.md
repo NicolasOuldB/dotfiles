@@ -13,7 +13,7 @@ stow zsh nvim tmux omniwm ghostty karabiner posting rex
 
 ## OmniWM
 Gestionnaire de fenêtres (disposition Niri, colonnes défilantes). Config dans `omniwm/.config/omniwm/` :
-- `settings.luau` : réglages (écart de 10, bordure orange de 6, fenêtres inactives assombries de 5 %, barre de workspaces intégrée, workspaces 1–3 sur l'écran principal et 4–6 sur le secondaire, règles d'apps). La fenêtre Settings d'OmniWM réécrit ce fichier à travers le lien stow : relire le diff avant de committer.
+- `settings.luau` : réglages (écart de 10, bordure orange de 6, fenêtres inactives assombries de 5 %, barre de workspaces intégrée (masquée en plein écran natif), workspaces 1–3 sur l'écran principal et 4–6 sur le secondaire, règles d'apps). La fenêtre Settings d'OmniWM réécrit ce fichier à travers le lien stow : relire le diff avant de committer.
 - `init.luau` : raccourcis repris d'AeroSpace.
 
 Premier lancement :
