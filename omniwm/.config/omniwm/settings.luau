@@ -66,7 +66,7 @@ local settings: OmniWMSettings = {
             minWidth = 800,
         },
         {
-            assignToWorkspace = "4",
+            assignToWorkspace = "3",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.mitchellh.ghostty",
             id = "7876C9EF-437E-4D4F-9C27-B1B02F4AABCE",
@@ -110,7 +110,7 @@ local settings: OmniWMSettings = {
             layout = "tile",
         },
         {
-            assignToWorkspace = "4",
+            assignToWorkspace = "2",
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.microsoft.VSCode",
             id = "3A8F7487-5117-4633-A2C2-A44A01B7492F",
