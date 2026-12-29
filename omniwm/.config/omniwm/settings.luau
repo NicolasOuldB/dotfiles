@@ -97,6 +97,7 @@ local settings: OmniWMSettings = {
             assignToWorkspaceForAllWindows = true,
             bundleId = "com.superlogical.rex",
             id = "F0D5A092-859C-4F61-8A58-C021F93BC55E",
+            layout = "tile",
         },
         {
             assignToWorkspace = "4",
