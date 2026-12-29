@@ -165,7 +165,7 @@ local settings: OmniWMSettings = {
             enabled = false,
             strength = 0.05,
         },
-        width = 8,
+        width = 6,
     },
     clipboard = {
         historyEnabled = false,
