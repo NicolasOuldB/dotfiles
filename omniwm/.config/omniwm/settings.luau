@@ -1506,7 +1506,7 @@ local settings: OmniWMSettings = {
         },
         {
             id = "8B8C45D6-CE9E-41D9-BD50-BE4989D5E3DE",
-            layoutType = "dwindle",
+            layoutType = "niri",
             monitorAssignment = {
                 type = "secondary",
             },
