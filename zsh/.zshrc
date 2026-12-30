@@ -29,6 +29,10 @@ export EDITOR=nvim
 # ---------------------
 # Keybings
 # ---------------------
+# Set vi mode explicitly: zsh only infers it from $VISUAL when that is already
+# inherited (not the case in Rex). Must run before the other bindkey calls.
+bindkey -v
+KEYTIMEOUT=1
 bindkey '^p' history-search-backward
 bindkey '^n' history-search-forward
 
